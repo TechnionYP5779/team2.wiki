@@ -9,8 +9,8 @@
 
 # Conclusions
 1. Deadline for project's subject & research
-1. Finish current sprint0 issues
-2) At any point of time, each student has 2 assigned issues at most
+2. Finish current sprint0 issues
+3. At any point of time, each student has 2 assigned issues at most
 4. Creating new issues for each task
 
 # Goals
@@ -20,4 +20,5 @@
 1. Creating new labels for 3 difficulty levels
 2. Labeling the new issues
 3. Assign yourself to the new issues
+4. Think about interesting topics for the project
 
