@@ -1,3 +1,5 @@
+This table describes the time our team spent working on each issue, and on those which we have not yet completed (while writing this lines), we estimate the time they will consume.
+
 | ﻿#Issue | Mins Spent | Hours ETA |
 |--------|------------|-----------|
 | 1      | 10         |           |
