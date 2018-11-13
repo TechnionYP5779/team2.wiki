@@ -2,9 +2,9 @@
 
 ## Team Members:
 
+* Jessica Shelly Milgram
 * Dor Kabareti
 * Omer Glick
-* Jessica Shelly Milgram
 * Guy Suday
 * Nerya Cohen
 * Tal Porat
