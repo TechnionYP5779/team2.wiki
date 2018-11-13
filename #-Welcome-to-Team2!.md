@@ -1,5 +1,3 @@
-# Welcome to Team2!
-
 ## Team Members:
 
 * Dor Kabareti
