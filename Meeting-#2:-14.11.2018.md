@@ -1,5 +1,5 @@
 * Date: 14/11/18 
-* Participants: 
+* Participants: all
 # Discussion Subjects
 * Issue reference via commit message - Nerya
 
