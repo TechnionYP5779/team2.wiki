@@ -17,8 +17,7 @@
 1. Two weeks after sprint0's deadline: Sunday 9/12/18
 2. Next week - 14/11/18
 ## Tasks
-1. Creating new labels for 3 difficulty levels
-2. Labeling the new issues
-3. Assign yourself to the new issues
-4. Think about interesting topics for the project
+1. Labeling the new issues
+1. Assign yourself to the new issues
+1. Think about interesting topics for the project
 
