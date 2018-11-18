@@ -14,11 +14,11 @@
 
 5. Clean up the code by selecting the "Clean up..." option in the Source tab
 
-6. If you added new files to the project use th commend "git add ."
+6. If you added new files to the project use the commend "git add ."
 
-7. Commit your changes using the commend - git -m "message" -a , the message need to explain your changes and include a reference to the issue that you were trying to fix
+7. Commit your changes using the commend  git -m "message" -a , the message needs to explain your changes and include a reference to the issue that you were trying to fix
 
-1. Use "git pull" to check if there are any conflict
+1. Use "git pull" to check if there are any conflicts
 
 1. Use "git push"
 
