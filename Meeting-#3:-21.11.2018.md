@@ -1,0 +1,21 @@
+* Date: 21/11/18 
+* Participants: all
+# Discussion Subjects
+* MetaTester
+* Ideas for the project
+* Sprint-Zero last issues
+* Personal progress issues
+
+
+
+# Conclusions
+1. Each member should update their personal progress continuously
+
+# Goals
+1. Finish Sprint-Zero on time
+2. Discuss several project subjects
+
+## Tasks
+
+
+
