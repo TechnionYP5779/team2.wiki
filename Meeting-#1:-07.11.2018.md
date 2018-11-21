@@ -1,4 +1,5 @@
 * Date: 7/11/18 
+* Time: 8:30-12:30
 * Participants: All
 # Discussion Subjects
 * Status meeting
