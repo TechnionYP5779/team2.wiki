@@ -1,6 +1,7 @@
 * [Home](https://github.com/TechnionYP5779/team2/wiki)
 * IDE setup
   * [SDK Installation](https://github.com/TechnionYP5779/team2/wiki/SDK-Installation)
+  * [Eclipse Installation](https://github.com/TechnionYP5779/team2/wiki/Eclipse-Installation)
 * Git
   * [Push Procedure](https://github.com/TechnionYP5779/team2/wiki/Push-procedure)
 * Team Meetings
