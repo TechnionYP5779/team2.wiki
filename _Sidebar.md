@@ -2,6 +2,9 @@
 * IDE setup
   * [SDK Installation](https://github.com/TechnionYP5779/team2/wiki/SDK-Installation)
   * [Eclipse Installation](https://github.com/TechnionYP5779/team2/wiki/Eclipse-Installation)
+  * [Spartanizer Installation](https://github.com/TechnionYP5779/team2/wiki/Spartanizer-Installation)
+  * [JVM Arguments & Flags](https://github.com/TechnionYP5779/team2/wiki/JVM-Arguments-&-Flags)
+  * [Github Issues Integration With Eclipse](https://github.com/TechnionYP5779/team2/wiki/Github-Issues-Integration-With-Eclipse)
 * Git
   * [Push Procedure](https://github.com/TechnionYP5779/team2/wiki/Push-procedure)
 * Team Meetings
