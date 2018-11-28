@@ -1,4 +1,4 @@
-**User Strories:**
+## **User Strories:**
 
 * As a user, I can enter my eating preferences (include ingredients I like/dislike, allergies, how much money I would like to pay), so that I will get the most suitable meals for me.
 * As a user, I can get the most suitable "Eating Path" for me, based on my preferences.
@@ -7,7 +7,7 @@
 * As a user, I can get "Challenging Eating Path", such as sweet, hot, vegan etc, so that I will try new dishes.
 
 
-**A User:**
+## **A User:**
 
 _A user is defined as such:_
 * User name
@@ -15,7 +15,7 @@ _A user is defined as such:_
 * Friends (interfacing with Facebook or  with an inner social network)
 * Is he a TopEater\ PowerUser (by standard deviation and a reward system that can give you a free meal\drink. Can also be a part of a social network with friends)
 
-**Meal Path:**
+## **Meal Path:**
 
 _A meal path is defined as:_
 1.  first dish(+apéritifs beverages)
@@ -31,7 +31,7 @@ _A score of a meal path is consistent of:_
 
 
 
-**Features:**
+## **Features:**
 
 * We can catalog meals by specific tags such as: peanuts allergies(peanuts, milk, gluten), meat, vegiterian, vegan, taste(salty, spicy, sweet, sour) - that will also have scale level
 * Accessibility: a website \ an app
@@ -39,7 +39,7 @@ _A score of a meal path is consistent of:_
 * User can review a meal path
 * Surprise me! - Choose a random meal path
 
-**Intefeces:**
+## **Interfaces:**
 
 1. Eater
 2. Dinner
