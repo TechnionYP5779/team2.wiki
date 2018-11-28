@@ -11,7 +11,7 @@
     3. Reservation: id, time of the reservation (timestamp), buyer and seller, start and end time, price
     4. User - Buyer/Seller: get id and name, contact details, add parking spot
     5. Price: get cost
-    6. Reservoir
+    6. Reservoir: different DBs for users (buyers/sellers), parking spots. actions of add, update, remove.
     7. Availability: List(?) of ranges (start and end times). is available now, is available at a certain time, intersection of 2 availabilities.
     8. DateTime
 * Update to JAVA 11
