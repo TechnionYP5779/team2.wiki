@@ -23,5 +23,6 @@
 # Goals
 
 ## Tasks
-
+* Create issues for the Parking interfaces
+* assign yourself to one of the above
 
