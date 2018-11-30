@@ -3,6 +3,7 @@
 * Participants: All
 
 # Discussion Subjects
+* Discussing the research we did last week about our own project ideas.
 * Discussing Parking Project user stories.
 * Discussing Parking Project design: Interfaces, DB's, technologies.
 * Interfaces for Parking Project (Names are NOT final):
@@ -19,10 +20,14 @@
 * Tests should not be written for private methods.
 
 # Conclusions
+* ForkIt is our chosen idea out of the 4 we have researched.
+* However, it has not been approved so we will (for now) work on the parking project.
 
 # Goals
+* Make a progress in the parking project
 
 ## Tasks
 * Create issues for the Parking interfaces
 * assign yourself to one of the above
+* Research about features to add, technologies to use (DB, Hosting, etc) 
 
