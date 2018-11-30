@@ -1,5 +1,5 @@
 * Date: 28/11/18 
-* Time: 9:30-12:30
+* Time: 9:30-12:30, 15:00-16:30
 * Participants: All
 
 # Discussion Subjects
@@ -18,6 +18,7 @@
 * Update to JAVA 11
 * When you write code, use interfaces. Help for code maintainability, tests, etc.
 * Tests should not be written for private methods.
+* Learn about Pull Requests and using Branches
 
 # Conclusions
 * ForkIt is our chosen idea out of the 4 we have researched.
