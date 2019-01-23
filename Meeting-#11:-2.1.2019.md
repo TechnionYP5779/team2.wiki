@@ -1,6 +1,7 @@
 * Date: 2/1/2019
 * Time: 14:15-15:00
-* Participants: Guy, Nerya, Tal, Addir, Itay Dabran
+* Participants: Guy, Nerya, Tal, Addir
+* Supervisors: Itay Dabran
 
 # Discussion Subjects
 * Itay presented us the Tryna Grub project
