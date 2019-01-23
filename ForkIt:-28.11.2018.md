@@ -1,1 +1,1 @@
-Discussed in #131
+Discussed in [#131](https://github.com/TechnionYP5779/team2/issues/131)
