@@ -15,6 +15,12 @@
   * [Meeting #4: 28/11/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%234:-28.11.2018)
   * [Meeting #5: 10/12/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%235:-10.12.2018)
   * [Meeting #6: 12/12/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%236:-12.12.2018)
+  * [Meeting #9: 26/12/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%239:-26.12.2018)
+  * [Meeting #10: 31/12/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2310:-31.12.2018)
+  * [Meeting #11: 2/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2311:-2.1.2019)
+  * [Meeting #12: 7/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2312:-7.1.2019)
+  * [Meeting #13: 10/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2313:-10.1.2019)
+  * [Meeting #14: 16/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2314:-16.1.2019)
 * Project Ideas
   * [ForkIt: 28/11/2018](https://github.com/TechnionYP5779/team2/wiki/ForkIt:-28.11.2018)
 * [Team](https://github.com/TechnionYP5779/team2/wiki/Team)
