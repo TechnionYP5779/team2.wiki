@@ -1,8 +1,6 @@
-We had two presentations.
-The first one was about showing what we achieved during the 1st sprint.
+After last week's presentation we've had a second presentation showing what we achieved, the reflection process we've went through and our plans for the next semester with a new project.
+The project we decided to continue with is Tryna Grub - an application for finding people to eat with more easily rather then inviting them via whatsapp or other means.
 
-
-The second presentation was about recap, reflection and plans for the next semester.
 The content of that presentation was as follows:
 ![](https://raw.githubusercontent.com/TechnionYP5779/team2/development/RRP/Slide1.JPG)
 ![](https://raw.githubusercontent.com/TechnionYP5779/team2/development/RRP/Slide2.JPG)
