@@ -1,6 +1,7 @@
 * Date: 24/12/2018
 * Time: 12:30-13:30
-* Participants: Addir, Omer, Tal, Nerya, Jessica, Dor and Prof. Yossi Gil
+* Participants: Addir, Omer, Tal, Nerya, Jessica, Dor
+* Supervisors: Prof. Yossi Gil
 
 # Discussion Subjects
 * Recap of last meeting with Boaz
