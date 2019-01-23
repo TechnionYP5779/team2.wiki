@@ -5,7 +5,7 @@
 # Discussion Subjects
 * discussing issue #158 - database & design
 * discussing issue #159 - web VS android
-* dusscusing issue #160 - GUI
+* disscusing issue #160 - GUI
 
 
 # Conclusions
