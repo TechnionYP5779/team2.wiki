@@ -32,6 +32,7 @@
   * Project Ideas
     * [ForkIt](https://github.com/TechnionYP5779/team2/wiki/ForkIt:-28.11.2018)
     * [ClassScheduling](https://github.com/TechnionYP5779/team2/wiki/ClassScheduling)
+    * [AutoPlanner](https://github.com/TechnionYP5779/team2/wiki/AutoPlanner)
 * Sprint 1
   * [First presentation](https://github.com/TechnionYP5779/team2/wiki/First-Presentation---02.01.2019)
   * [Second presentation](https://github.com/TechnionYP5779/team2/wiki/Second-Presentation----09.01.2019)
