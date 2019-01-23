@@ -20,5 +20,5 @@
   * [ForkIt: 28/11/2018](https://github.com/TechnionYP5779/team2/wiki/ForkIt:-28.11.2018)
 * [Team](https://github.com/TechnionYP5779/team2/wiki/Team)
   * [Schedule Breaks](https://github.com/TechnionYP5779/team2/wiki/Schedule---Breaks)
-*Sprint 2
+* Sprint 2
   * [First presentation](https://github.com/TechnionYP5779/team2/wiki/First-Presentation---02.01.2019)
