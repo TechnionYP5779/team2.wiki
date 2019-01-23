@@ -25,7 +25,7 @@
   * [Meeting #14: 16/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2314:-16.1.2019)
   * [Meeting #15: 22/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2315:-22.1.2019)
   * [Meeting #16: 23/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2316:-23.1.2019)
-* [Team](https://github.com/TechnionYP5779/team2/wiki/Team)
+* [Team Information](https://github.com/TechnionYP5779/team2/wiki/Team)
   * [Schedule Breaks](https://github.com/TechnionYP5779/team2/wiki/Schedule---Breaks)
   * [Personal work](https://github.com/TechnionYP5779/team2/wiki/Personal-work)
 * Sprint 0
