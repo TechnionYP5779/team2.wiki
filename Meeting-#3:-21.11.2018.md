@@ -1,7 +1,7 @@
 * Date: 21/11/18 
 * Time: 8:30-12:30
 * Participants: all
-* Supervisors: Yossi Gil
+* Supervisors: Prof. Yossi Gil
 
 # Discussion Subjects
 * MetaTester
