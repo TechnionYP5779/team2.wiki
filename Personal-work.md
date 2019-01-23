@@ -1,7 +1,7 @@
-Addir's Personal Progress  - #123
-Jessica's Personal Progress - #122
-Nerya's Personal Progress - #120
-Omer's Personal Progress - #119
-Dor's Personal Progress - #118
-Tal's Personal Progress - #116
-Guy's Personal Progress - #115
+* Addir's Personal Progress  - [#123](https://github.com/TechnionYP5779/team2/issues/123)
+* Jessica's Personal Progress - [#122](https://github.com/TechnionYP5779/team2/issues/122)
+* Nerya's Personal Progress - [#120](https://github.com/TechnionYP5779/team2/issues/120)
+* Omer's Personal Progress - [#119](https://github.com/TechnionYP5779/team2/issues/119)
+* Dor's Personal Progress - [#118](https://github.com/TechnionYP5779/team2/issues/118)
+* Tal's Personal Progress - [#116](https://github.com/TechnionYP5779/team2/issues/116)
+* Guy's Personal Progress - [#115](https://github.com/TechnionYP5779/team2/issues/115)
