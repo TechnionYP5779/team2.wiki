@@ -1,6 +1,8 @@
 * Date: 7/11/18 
 * Time: 8:30-12:30
 * Participants: All
+* Supervisors: Yossi Gil
+
 # Discussion Subjects
 * Status meeting
 * Organizing wiki format
