@@ -1,6 +1,7 @@
 * Date: 26/12/2018
 * Time: 08:30-09:30
 * Participants: All
+* Supervisors: Prof. Yossi Gil
 
 # Discussion Subjects
 * Look at all the issues that are open and decide who does what (Using sticky-notes)
