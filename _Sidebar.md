@@ -23,6 +23,7 @@
   * [Meeting #14: 16/1/2019](https://github.com/TechnionYP5779/team2/wiki/Meeting-%2314:-16.1.2019)
 * [Team](https://github.com/TechnionYP5779/team2/wiki/Team)
   * [Schedule Breaks](https://github.com/TechnionYP5779/team2/wiki/Schedule---Breaks)
+  * [Personal work](https://github.com/TechnionYP5779/team2/wiki/Personal-work)
 * Sprint 0
   * Project Ideas
     * [ForkIt: 28/11/2018](https://github.com/TechnionYP5779/team2/wiki/ForkIt:-28.11.2018)
