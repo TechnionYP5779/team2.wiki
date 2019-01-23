@@ -7,7 +7,7 @@
   * [Github Issues Integration With Eclipse](https://github.com/TechnionYP5779/team2/wiki/Github-Issues-Integration-With-Eclipse)
     * [Add Your Repository Issues To Eclipse](https://github.com/TechnionYP5779/team2/wiki/Add-Your-Repository-Issues-To-Eclipse)
     * [Show Repository Issues In Eclipse](https://github.com/TechnionYP5779/team2/wiki/Show-Repository-Issues-In-Eclipse)
-   * [Push Procedure](https://github.com/TechnionYP5779/team2/wiki/Push-procedure)
+  * [Push Procedure](https://github.com/TechnionYP5779/team2/wiki/Push-procedure)
 * Team Meetings
   * [Meeting #1: 07/11/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%231:-07.11.2018)
   * [Meeting #2: 14/11/2018](https://github.com/TechnionYP5779/team2/wiki/Meeting-%232:-14.11.2018)
