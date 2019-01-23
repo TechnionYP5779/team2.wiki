@@ -1,6 +1,8 @@
 * Date: 14/11/18 
 * Time: 8:30-12:30
 * Participants: all
+* Supervisors: Yossi Gil
+
 # Discussion Subjects
 * Issue reference via commit message
 * Travis
